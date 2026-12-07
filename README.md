@@ -1,10 +1,10 @@
 # Lighthouse report
 
-Generated 2026-11-27 09:22 UTC from commit `7b8b2a8`.
+Generated 2026-12-07 17:55 UTC from commit `2715988`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
-| /index.html | 🟢 95 | 🟢 100 | 🟢 96 | 🟢 91 |
+| /index.html | 🟠 75 | 🟢 95 | 🟢 96 | 🟢 91 |
 
 🟢 90–100 good · 🟠 50–89 needs improvement · 🔴 0–49 poor
 
@@ -12,12 +12,17 @@ For full explanations and advice, download **lighthouse-html-reports** from the 
 
 ## /index.html
 
+- **Largest Contentful Paint** (9.0 s)
 - **Browser errors were logged to the console**
+- **Time to Interactive** (9.0 s)
+- **Largest Contentful Paint element** (9,010 ms)
 - **Image elements do not have explicit `width` and `height`**
-- **Preload Largest Contentful Paint image** (Est savings of 790 ms)
+- **Background and foreground colors do not have a sufficient contrast ratio.**
 - **Eliminate render-blocking resources** (Est savings of 150 ms)
+- **Serve images in next-gen formats** (Est savings of 1,425 KiB)
+- **Properly size images** (Est savings of 1,311 KiB)
 - **Document does not have a meta description**
-- **Improve image delivery** (Est savings of 22 KiB)
+- **Improve image delivery** (Est savings of 1,533 KiB)
 - **LCP request discovery**
 - **Network dependency tree**
 - **Render blocking requests**
