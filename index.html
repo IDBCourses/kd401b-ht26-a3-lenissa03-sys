@@ -13,15 +13,10 @@
     <link rel="stylesheet" href="style.css" />
 
     <!-- Colour theme -->
-    <link id="themeStylesheet" rel="stylesheet" href="blue.css" />
+    <link id="themeStylesheet" rel="stylesheet" href="white.css" />
 
-    <!-- Reading mode, initially disabled -->
-    <link
-      id="readingStylesheet"
-      rel="stylesheet"
-      href="reading-mode.css"
-      disabled
-    />
+    <!-- Typography stylesheet -->
+    <link id="typeStylesheet" rel="stylesheet" href="type.css" />
   </head>
 
   <body>
@@ -29,41 +24,40 @@
     <div class="controls">
       <button id="readingToggle">Reading mode</button>
 
-      <div class="palette-buttons">
+      <!-- COLOUR THEME MENU -->
+      <div class="theme-menu">
         <button
-          class="colour-button blue"
-          data-theme="blue.css"
-          aria-pressed="true"
-          aria-label="Blue theme"
-        ></button>
+          id="themeToggle"
+          class="theme-toggle"
+          aria-label="Open colour themes"
+          aria-expanded="false"
+          aria-controls="themePicker"
+        >
+          🎨
+        </button>
 
-        <button
-          class="colour-button brown"
-          data-theme="brown.css"
-          aria-pressed="false"
-          aria-label="Brown theme"
-        ></button>
+        <div id="themePicker" class="theme-picker" hidden>
+          <button
+            class="colour-button white"
+            data-theme="white.css"
+            aria-pressed="true"
+            aria-label="White theme"
+          ></button>
 
-        <button
-          class="colour-button green"
-          data-theme="green.css"
-          aria-pressed="false"
-          aria-label="Green theme"
-        ></button>
+          <button
+            class="colour-button brown"
+            data-theme="brown.css"
+            aria-pressed="false"
+            aria-label="Brown theme"
+          ></button>
 
-        <button
-          class="colour-button purple"
-          data-theme="purple.css"
-          aria-pressed="false"
-          aria-label="Purple theme"
-        ></button>
-
-        <button
-          class="colour-button white"
-          data-theme="white.css"
-          aria-pressed="false"
-          aria-label="White theme"
-        ></button>
+          <button
+            class="colour-button green"
+            data-theme="green.css"
+            aria-pressed="false"
+            aria-label="Green theme"
+          ></button>
+        </div>
       </div>
     </div>
 
@@ -84,13 +78,64 @@
 
         <figure class="portfolio-image">
           <img
-            src="https://picsum.photos/seed/portfolio/600/400"
-            alt="Portfolio project preview"
+            src="lenissa-avatar.png"
+            alt="3D cartoon avatar of Lenissa with voluminous curly hair"
           />
         </figure>
 
         <h2>INTERACTION DESIGNER</h2>
       </section>
     </main>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section">
+      <h2 class="projects-heading">PROJECTS</h2>
+
+      <div class="projects-list">
+        <!-- PHASE 1: TWO IMAGES -->
+        <a
+          href="phase-1.html"
+          class="project-item"
+          data-images="paper.prototype.jpg,press.fit.container.JPG"
+        >
+          <span>PHASE 1</span>
+          <span class="project-number">01</span>
+        </a>
+
+        <!-- PROGRAMMING INSTRUMENT: ONE IMAGE -->
+        <a
+          href="programming-instrument.html"
+          class="project-item"
+          data-images="Christmas.tree.png"
+        >
+          <span>PROGRAMMING INSTRUMENT</span>
+          <span class="project-number">02</span>
+        </a>
+
+        <!-- FUTURE PROJECTS -->
+        <div class="project-item empty-project">
+          <span>EMPTY</span>
+          <span class="project-number">03</span>
+        </div>
+
+        <div class="project-item empty-project">
+          <span>EMPTY</span>
+          <span class="project-number">04</span>
+        </div>
+
+        <div class="project-item empty-project">
+          <span>EMPTY</span>
+          <span class="project-number">05</span>
+        </div>
+      </div>
+
+      <!-- FLOATING IMAGE PREVIEW -->
+      <div class="project-preview"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+      <h2 class="contact-title">CONTACT</h2>
+    </section>
   </body>
 </html>

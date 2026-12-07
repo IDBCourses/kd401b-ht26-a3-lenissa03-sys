@@ -3,10 +3,10 @@
   --PAGE42: #d0ff00;
   --PAGE43: #13511c;
 
-  --color-bg: var(--PAGE43);
+  --color-bg: var(--PAGE41);
   --color-heading: var(--PAGE42);
-  --color-role: var(--PAGE41);
-  --color-small: var(--PAGE41);
+  --color-role: var(--PAGE43);
+  --color-small: var(--PAGE43);
   --color-accent: var(--PAGE42);
   --color-surface: transparent;
 }

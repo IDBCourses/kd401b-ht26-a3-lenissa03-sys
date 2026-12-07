@@ -1,0 +1,75 @@
+/* NORMAL MODE TYPOGRAPHY VARIABLES */
+
+:root {
+  /* H1 */
+  --font-h1: Futura, "Arial Narrow", Impact, sans-serif;
+  --size-h1: clamp(2.5rem, 8vw, 5rem);
+  --weight-h1: 900;
+  --line-height-h1: 1.2;
+  --letter-spacing-h1: -0.03em;
+
+  /* H2 */
+  --font-h2: Futura, "Arial Narrow", Impact, sans-serif;
+  --size-h2: clamp(2.5rem, 8vw, 5rem);
+  --weight-h2: 900;
+  --line-height-h2: 1.2;
+  --letter-spacing-h2: -0.02em;
+
+  /* LOCATION */
+  --font-location: Futura, "Arial Narrow", Impact, sans-serif;
+  --size-location: 1rem;
+  --weight-location: 700;
+  --line-height-location: 1.2;
+  --letter-spacing-location: 0.08em;
+
+  /* EMAIL */
+  --font-email: Futura, "Arial Narrow", Impact, sans-serif;
+  --size-email: 0.5rem;
+  --weight-email: 400;
+  --line-height-email: 1.5;
+  --letter-spacing-email: 0.05em;
+}
+
+/* LOCATION */
+
+.location {
+  font-family: var(--font-location);
+  font-size: var(--size-location);
+  font-weight: var(--weight-location);
+  line-height: var(--line-height-location);
+  letter-spacing: var(--letter-spacing-location);
+}
+
+/* EMAIL */
+
+.email {
+  font-size: 0.9rem;
+  letter-spacing: var(--letter-spacing-email);
+}
+
+.email a {
+  font-family: var(--font-email);
+  font-size: var(--size-email);
+  font-weight: var(--weight-email);
+  line-height: var(--line-height-email);
+}
+
+/* H1 */
+
+.intro h1 {
+  font-family: var(--font-h1);
+  font-size: var(--size-h1);
+  font-weight: var(--weight-h1);
+  line-height: var(--line-height-h1);
+  letter-spacing: var(--letter-spacing-h1);
+}
+
+/* H2 */
+
+.intro h2 {
+  font-family: var(--font-h2);
+  font-size: var(--size-h2);
+  font-weight: var(--weight-h2);
+  line-height: var(--line-height-h2);
+  letter-spacing: var(--letter-spacing-h2);
+}

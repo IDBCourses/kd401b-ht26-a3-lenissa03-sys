@@ -1,0 +1,93 @@
+/* READING MODE TYPOGRAPHY VARIABLES */
+
+:root {
+  /* H1 */
+  --font-h1-readable: "Atkinson Hyperlegible", sans-serif;
+  --size-h1-readable: clamp(2.5rem, 8vw, 5rem);
+  --weight-h1-readable: 700;
+  --line-height-h1-readable: 1.2;
+  --letter-spacing-h1-readable: normal;
+
+  /* H2 */
+  --font-h2-readable: "Atkinson Hyperlegible", sans-serif;
+  --size-h2-readable: clamp(2.5rem, 8vw, 5rem);
+  --weight-h2-readable: 700;
+  --line-height-h2-readable: 1.3;
+  --letter-spacing-h2-readable: normal;
+
+  /* BODY */
+  --font-body-readable: "Atkinson Hyperlegible", sans-serif;
+  --size-body-readable: 1.125rem;
+  --weight-body-readable: 400;
+  --line-height-body-readable: 1.6;
+
+  /* LOCATION */
+  --font-location-readable: "Atkinson Hyperlegible", sans-serif;
+  --size-location-readable: 1rem;
+  --weight-location-readable: 700;
+  --line-height-location-readable: 1.5;
+  --letter-spacing-location-readable: normal;
+
+  /* EMAIL */
+  --font-email-readable: "Atkinson Hyperlegible", sans-serif;
+  --size-email-readable: 1rem;
+  --weight-email-readable: 400;
+  --line-height-email-readable: 1.5;
+  --letter-spacing-email-readable: normal;
+}
+
+/* BODY */
+
+body {
+  font-family: var(--font-body-readable);
+  font-size: var(--size-body-readable);
+  font-weight: var(--weight-body-readable);
+  line-height: var(--line-height-body-readable);
+}
+
+/* LOCATION */
+
+.location {
+  font-family: var(--font-location-readable);
+  font-size: var(--size-location-readable);
+  font-weight: var(--weight-location-readable);
+  line-height: var(--line-height-location-readable);
+  letter-spacing: var(--letter-spacing-location-readable);
+}
+
+/* EMAIL */
+
+.email,
+.email a {
+  font-family: var(--font-email-readable);
+  font-size: var(--size-email-readable);
+  font-weight: var(--weight-email-readable);
+  line-height: var(--line-height-email-readable);
+  letter-spacing: var(--letter-spacing-email-readable);
+}
+
+/* H1 */
+
+.intro h1 {
+  font-family: var(--font-h1-readable);
+  font-size: var(--size-h1-readable);
+  font-weight: var(--weight-h1-readable);
+  line-height: var(--line-height-h1-readable);
+  letter-spacing: var(--letter-spacing-h1-readable);
+}
+
+/* H2 */
+
+.intro h2 {
+  font-family: var(--font-h2-readable);
+  font-size: var(--size-h2-readable);
+  font-weight: var(--weight-h2-readable);
+  line-height: var(--line-height-h2-readable);
+  letter-spacing: var(--letter-spacing-h2-readable);
+}
+
+/* BUTTONS */
+
+button {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+}
