@@ -10,6 +10,17 @@
   --color-small: var(--PAGE11);
   --color-accent: var(--PAGE13);
   --color-surface: transparent;
+
+  /* PROJECTS */
+  --projects-bg: var(--PAGE14);
+  --projects-heading: var(--PAGE13);
+  --projects-text: #70e4ef;
+  --projects-number: #ffffff;
+
+  /* CONTACT */
+  --contact-bg: var(--PAGE12);
+  --contact-title: var(--PAGE11);
+  --contact-links: #ffffff;
 }
 
 body {
@@ -39,6 +50,7 @@ button:not(.colour-button) {
   background-color: var(--color-heading);
   color: var(--color-bg);
 }
+
 .location {
   color: var(--color-small);
 }

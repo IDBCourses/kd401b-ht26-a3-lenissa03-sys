@@ -171,12 +171,13 @@ button {
     width: 85%;
   }
 }
+
 /* CONTACT SECTION */
 
 .contact-section {
   width: 100%;
   min-height: 100vh;
-  background-color: #c9cdbf;
+  background-color: var(--contact-bg, #c7ccbe);
 
   display: flex;
   flex-direction: column;
@@ -194,7 +195,7 @@ button {
   font-weight: 900;
   line-height: 1;
   white-space: nowrap;
-  color: white;
+  color: var(--contact-title, #ffffff);
   margin: 0;
   transform: scaleY(3.5);
   transform-origin: center;
@@ -210,7 +211,7 @@ button {
 }
 
 .contact-links a {
-  color: #17483e;
+  color: var(--contact-links, #004137);
   text-decoration: none;
   font-weight: 700;
 }
@@ -224,7 +225,7 @@ button {
   padding: 100px 5%;
   box-sizing: border-box;
 
-  background-color: var(--color-bg, #ffffff);
+  background-color: var(--projects-bg, #ffffff);
   overflow: visible;
 }
 
@@ -235,7 +236,7 @@ button {
   font-family: Futura, Arial, sans-serif;
   font-size: clamp(2.5rem, 5vw, 5rem);
   font-weight: 900;
-  color: var(--color-heading, #17483e);
+  color: var(--projects-heading, #004137);
   margin: 0 0 60px;
 }
 
@@ -264,7 +265,7 @@ button {
   line-height: 0.95;
   letter-spacing: -0.05em;
 
-  color: #c5cecb;
+  color: var(--projects-text, #737c73);
   text-decoration: none;
   text-align: center;
 
@@ -276,7 +277,7 @@ button {
 
 .project-item:hover,
 .project-item:focus {
-  color: var(--color-heading, #17483e);
+  color: var(--projects-heading, #004137);
 }
 
 /* PROJECT NUMBER */
@@ -284,6 +285,7 @@ button {
 .project-number {
   position: absolute;
   right: 0;
+  color: var(--projects-number, #737c73);
 
   font-family: Arial, sans-serif;
   font-size: 0.9rem;
@@ -298,15 +300,10 @@ button {
 }
 
 .empty-project:hover {
-  color: #c5cecb;
+  color: var(--projects-text, #737c73);
 }
 
 /* PROJECT IMAGE REVEAL */
-
-.projects-section {
-  position: relative;
-  isolation: isolate;
-}
 
 .project-preview {
   position: absolute;
@@ -365,14 +362,6 @@ button {
 }
 
 /* MOBILE */
-
-@media (max-width: 600px) {
-  .project-preview {
-    display: none;
-  }
-}
-
-/* SMALL SCREENS */
 
 @media (max-width: 600px) {
   .projects-section {

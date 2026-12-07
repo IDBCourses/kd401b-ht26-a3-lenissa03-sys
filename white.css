@@ -9,6 +9,17 @@
   --color-small: var(--PAGE23);
   --color-accent: var(--PAGE21);
   --color-surface: transparent;
+
+  /* PROJECTS SECTION */
+  --projects-bg: #ffffff;
+  --projects-heading: #000000;
+  --projects-text: #004137;
+  --projects-number: #000000;
+
+  /* CONTACT SECTION */
+  --contact-bg: #004137;
+  --contact-title: #ffffff;
+  --contact-links: #004137;
 }
 
 body {

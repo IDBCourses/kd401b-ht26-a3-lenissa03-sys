@@ -34,6 +34,20 @@
   --weight-email-readable: 400;
   --line-height-email-readable: 1.5;
   --letter-spacing-email-readable: normal;
+
+  /* PROJECTS */
+  --font-project-readable: "Atkinson Hyperlegible", sans-serif;
+  --size-project-readable: clamp(2rem, 5vw, 5rem);
+  --weight-project-readable: 700;
+  --line-height-project-readable: 1.3;
+  --letter-spacing-project-readable: normal;
+
+  /* CONTACT */
+  --font-contact-readable: "Atkinson Hyperlegible", sans-serif;
+  --size-contact-readable: clamp(3rem, 10vw, 7rem);
+  --weight-contact-readable: 700;
+  --line-height-contact-readable: 1.2;
+  --letter-spacing-contact-readable: normal;
 }
 
 /* BODY */
@@ -66,7 +80,7 @@ body {
   letter-spacing: var(--letter-spacing-email-readable);
 }
 
-/* H1 */
+/* INTRO HEADINGS */
 
 .intro h1 {
   font-family: var(--font-h1-readable);
@@ -76,14 +90,52 @@ body {
   letter-spacing: var(--letter-spacing-h1-readable);
 }
 
-/* H2 */
-
 .intro h2 {
   font-family: var(--font-h2-readable);
   font-size: var(--size-h2-readable);
   font-weight: var(--weight-h2-readable);
   line-height: var(--line-height-h2-readable);
   letter-spacing: var(--letter-spacing-h2-readable);
+}
+
+/* PROJECTS SECTION */
+
+.projects-heading,
+.project-item {
+  font-family: var(--font-project-readable);
+  font-weight: var(--weight-project-readable);
+  letter-spacing: var(--letter-spacing-project-readable);
+}
+
+.projects-heading {
+  line-height: var(--line-height-project-readable);
+}
+
+.project-item {
+  font-size: var(--size-project-readable);
+  line-height: var(--line-height-project-readable);
+}
+
+/* CONTACT SECTION */
+
+.contact-title {
+  font-family: var(--font-contact-readable);
+  font-size: var(--size-contact-readable);
+  font-weight: var(--weight-contact-readable);
+  line-height: var(--line-height-contact-readable);
+  letter-spacing: var(--letter-spacing-contact-readable);
+
+  /* Remove the stretched display typography */
+  transform: none;
+  white-space: normal;
+  text-align: center;
+}
+
+.contact-links a {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.6;
 }
 
 /* BUTTONS */
