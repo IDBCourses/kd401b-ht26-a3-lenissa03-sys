@@ -1,10 +1,10 @@
 # Lighthouse report
 
-Generated 2026-12-08 16:07 UTC from commit `faecd9e`.
+Generated 2026-12-08 16:22 UTC from commit `6125836`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
-| /contact.html | 🟢 99 | 🟢 92 | 🟢 96 | 🟢 90 |
+| /contact.html | 🟢 100 | 🟢 92 | 🟢 96 | 🟢 90 |
 | /index.html | 🟠 75 | 🟢 100 | 🟢 96 | 🟢 91 |
 
 🟢 90–100 good · 🟠 50–89 needs improvement · 🔴 0–49 poor
@@ -14,9 +14,9 @@ For full explanations and advice, download **lighthouse-html-reports** from the 
 ## /contact.html
 
 - **Browser errors were logged to the console**
-- **Preconnect to required origins** (Est savings of 90 ms)
+- **Preconnect to required origins** (Est savings of 100 ms)
 - **Background and foreground colors do not have a sufficient contrast ratio.**
-- **Eliminate render-blocking resources** (Est savings of 910 ms)
+- **Eliminate render-blocking resources** (Est savings of 840 ms)
 - **Document does not have a meta description**
 - **Network dependency tree**
 - **Render blocking requests**
