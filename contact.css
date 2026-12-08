@@ -167,6 +167,8 @@ body {
 
 .send-button span {
   display: inline-block;
+  color: #000000;
+  background-color: #ffffff;
   letter-spacing: normal;
 }
 
