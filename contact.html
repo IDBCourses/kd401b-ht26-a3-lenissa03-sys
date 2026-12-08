@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact | Lenissa Boubou</title>
+
+    <link rel="stylesheet" href="contact.css" />
+    <script src="contact.js" defer></script>
+  </head>
+
+  <body>
+    <main class="contact-page">
+      <a href="index.html" class="back-link"> ← BACK TO PORTFOLIO </a>
+
+      <header class="form-header">
+        <p class="form-label">LET'S TALK</p>
+        <h1>CONTACT ME.</h1>
+        <p class="form-description">
+          HAVE A QUESTION, IDEA OR OPPORTUNITY? I'D LOVE TO HEAR FROM YOU.
+        </p>
+      </header>
+
+      <form id="contactForm">
+        <!-- NAME -->
+        <div class="form-field">
+          <label for="name">01 / FULL NAME</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="First & last name"
+            required
+          />
+        </div>
+
+        <!-- EMAIL -->
+        <div class="form-field">
+          <label for="email">02 / EMAIL</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="email@"
+            required
+          />
+        </div>
+
+        <!-- REASON -->
+        <div class="form-field">
+          <label for="reason">03 / REASON FOR CONTACT</label>
+
+          <select id="reason" name="reason" required>
+            <option value="" disabled selected>Choose a reason</option>
+            <option value="Job opportunity">Job opportunity</option>
+            <option value="Education">Education</option>
+            <option value="Opportunity">Opportunity</option>
+            <option value="Your mum">Your mum</option>
+          </select>
+        </div>
+
+        <!-- MESSAGE -->
+        <div class="form-field">
+          <label for="message">04 / YOUR MESSAGE</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Enter your message here..."
+            required
+          ></textarea>
+        </div>
+
+        <!-- SEND -->
+        <button type="submit" class="send-button">SEND <span>→</span></button>
+      </form>
+
+      <footer class="contact-footer">LENISSA BOUBOU · MALMÖ, SWEDEN</footer>
+    </main>
+  </body>
+</html>

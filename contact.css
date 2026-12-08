@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap");
+
+/* GENERAL */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #111111;
+  font-family: Futura, "Arial Narrow", Impact, sans-serif;
+}
+
+.contact-page {
+  width: min(100% - 10%, 1100px);
+  margin: 0 auto;
+  padding: 35px 0 50px;
+}
+
+/* BACK LINK */
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 65px;
+  color: #111111;
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* HEADER */
+
+.form-header {
+  margin-bottom: 55px;
+}
+
+.form-label {
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+}
+
+.form-header h1 {
+  margin: 10px 0;
+  font-size: clamp(3rem, 9vw, 7rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.form-description {
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+}
+
+/* FORM */
+
+#contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-field label {
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+}
+
+/* INPUTS */
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 22px 25px;
+
+  background: #dfe1e5;
+  color: #757575;
+
+  border: 3px solid #111111;
+  border-radius: 17px;
+
+  font-family: Futura, "Arial Narrow", Impact, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+
+  box-shadow:
+    0 9px 0 #111111,
+    0 15px 18px rgba(0, 0, 0, 0.25);
+
+  outline: none;
+}
+
+/* PLACEHOLDER */
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #757575;
+  opacity: 1;
+}
+
+/* FOCUS EFFECT */
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: 3px solid #757575;
+  outline-offset: 4px;
+}
+
+/* DROPDOWN */
+
+.form-field select {
+  cursor: pointer;
+}
+
+/* MESSAGE */
+
+.form-field textarea {
+  min-height: 260px;
+  resize: vertical;
+}
+
+/* SEND BUTTON */
+
+.send-button {
+  align-self: flex-start;
+
+  padding: 15px 25px;
+
+  background: #dfe1e5;
+  color: #111111;
+
+  border: 3px solid #111111;
+  border-radius: 17px;
+
+  font-family: Futura, "Arial Narrow", Impact, sans-serif;
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 900;
+  letter-spacing: 0.18em;
+
+  box-shadow:
+    0 9px 0 #111111,
+    0 15px 18px rgba(0, 0, 0, 0.3);
+
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.send-button span {
+  display: inline-block;
+  letter-spacing: normal;
+}
+
+.send-button:hover {
+  transform: translateY(4px);
+  box-shadow:
+    0 5px 0 #111111,
+    0 10px 14px rgba(0, 0, 0, 0.25);
+}
+
+.send-button:active {
+  transform: translateY(8px);
+  box-shadow: 0 1px 0 #111111;
+}
+
+/* FOOTER */
+
+.contact-footer {
+  margin-top: 90px;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .contact-page {
+    width: 90%;
+    padding-top: 25px;
+  }
+
+  .back-link {
+    margin-bottom: 45px;
+  }
+
+  .form-header {
+    margin-bottom: 40px;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    padding: 17px;
+    font-size: 17px;
+  }
+
+  .form-field textarea {
+    min-height: 200px;
+  }
+
+  .send-button {
+    font-size: 2rem;
+  }
+}
