@@ -115,15 +115,6 @@ body {
   opacity: 1;
 }
 
-/* FOCUS EFFECT */
-
-.form-field input:focus,
-.form-field select:focus,
-.form-field textarea:focus {
-  outline: 3px solid #757575;
-  outline-offset: 4px;
-}
-
 /* DROPDOWN */
 
 .form-field select {
@@ -137,6 +128,15 @@ body {
   resize: vertical;
 }
 
+/* FOCUS EFFECT */
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: 3px solid #757575;
+  outline-offset: 4px;
+}
+
 /* SEND BUTTON */
 
 .send-button {
@@ -144,8 +144,8 @@ body {
 
   padding: 15px 25px;
 
-  background: #dfe1e5;
-  color: #111111;
+  background: #ffffff;
+  color: #000000;
 
   border: 3px solid #111111;
   border-radius: 17px;
